@@ -6,48 +6,83 @@
   <title>Belajar dengan Damai, Tanpa Demo</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <h1>Belajar dengan Damai, Tanpa Demo</h1>
-    <p>Mari wujudkan suasana belajar yang tenang, penuh dialog, dan penuh solusi.</p>
+<body class="dark">
+  <!-- Background Bubble -->
+  <div class="bubbles"></div>
+
+  <!-- Toggle Mode -->
+  <button class="toggle-mode" onclick="toggleMode()">🌙</button>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1 id="typing"></h1>
+      <p>Mari wujudkan aspirasi tanpa demo, dengan cara damai & dialog 🌱</p>
+      <a href="#belajar" class="cta">Mulai Belajar</a>
+    </div>
   </header>
 
+  <!-- Main Content -->
   <main>
-    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" alt="Belajar dengan damai">
-    
-    <section>
-      <h2>Pentingnya Belajar dengan Damai</h2>
-      <p>
-        Belajar adalah hak setiap orang. Dengan suasana damai, kita bisa lebih fokus, 
-        memahami pelajaran, dan meraih prestasi tanpa adanya gangguan.
-      </p>
+    <!-- Gambar Utama -->
+    <section class="image-section scroll">
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" 
+           alt="Belajar dengan Damai">
     </section>
 
-    <section>
-      <h2>Dialog sebagai Solusi</h2>
-      <p>
-        Saat terjadi perbedaan pendapat, dialog adalah jalan terbaik. 
-        Dengan saling mendengar dan berbicara baik-baik, kita dapat menemukan solusi tanpa harus melakukan demo.
-      </p>
+    <!-- Cards -->
+    <section id="belajar" class="cards">
+      <div class="card scroll">
+        <h2>📘 Belajar Tenang</h2>
+        <p>Suasana damai membuat pikiran lebih fokus, ilmu mudah masuk, dan prestasi meningkat.</p>
+      </div>
+
+      <div class="card scroll">
+        <h2>🤝 Dialog Solusi</h2>
+        <p>Perbedaan pendapat lebih bijak diselesaikan dengan dialog. Saling mendengar lebih kuat daripada teriakan di jalanan.</p>
+      </div>
+
+      <div class="card scroll">
+        <h2>🚫 Tanpa Demo</h2>
+        <p>Aksi demo sering berakhir ricuh. Aspirasi lebih efektif disampaikan dengan damai, musyawarah, dan bijaksana.</p>
+      </div>
     </section>
 
-    <section>
-      <h2>Belajar dengan Bijak</h2>
-      <p>
-        Mari kita biasakan menyampaikan aspirasi dengan cara bijak, santun, dan damai. 
-        Karena masa depan cerah berawal dari hati yang tenang.
-      </p>
+    <!-- Galeri Gambar -->
+    <section class="gallery scroll">
+      <h2>📸 Belajar & Damai dalam Gambar</h2>
+      <div class="gallery-container">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Diskusi bersama">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" alt="Belajar tenang">
+        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70" alt="Kerjasama damai">
+      </div>
     </section>
 
-    <div class="motivasi">
-      <button onclick="tampilkanMotivasi()">💡 Dapatkan Motivasi</button>
+    <!-- Quote Slider -->
+    <section class="slider scroll">
+      <h2>💡 Pesan Damai</h2>
+      <div class="slider-container">
+        <button class="prev" onclick="prevSlide()">❮</button>
+        <div id="quotes" class="quotes"></div>
+        <button class="next" onclick="nextSlide()">❯</button>
+      </div>
+    </section>
+
+    <!-- Motivasi Generator -->
+    <section class="motivasi scroll">
+      <h2>🎯 Inspirasi Hari Ini</h2>
+      <button onclick="tampilkanMotivasi()">Dapatkan Motivasi</button>
       <p id="pesan"></p>
-    </div>
+    </section>
   </main>
 
+  <!-- Footer -->
   <footer>
-    &copy; 2025 Belajar Damai | By Muhammad Vallen Nur Rizky
+    <p>&copy; 2025 Belajar Damai | By Muhammad Vallen Nur Rizky</p>
   </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTopBtn" onclick="scrollToTop()">⬆️</button>
 
   <script src="script.js"></script>
 </body>
